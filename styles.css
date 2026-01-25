@@ -1,2 +1,87 @@
 
 /* Your CSS Code here. */
+/* General Body Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f0f4f8;
+    color: #333;
+}
+
+/* Heading */
+h1[role="heading"] {
+    text-align: center;
+    margin-top: 20px;
+    color: #1e3a8a; /* Blue-ish color */
+}
+
+/* Navigation Bar */
+nav[role="navigation"] {
+    background-color: #1e40af; /* Dark Blue */
+    padding: 10px 0;
+}
+
+nav[role="navigation"] ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav[role="navigation"] li {
+    margin: 0 15px;
+}
+
+nav[role="navigation"] a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav[role="navigation"] a:hover {
+    text-decoration: underline;
+}
+
+/* Image */
+img[role="img"] {
+    display: block;
+    margin: 20px auto;
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    border: 3px solid #1e3a8a;
+}
+
+/* Description */
+p[role="document"] {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    font-size: 1.1em;
+}
+
+/* List */
+ul[role="list"] {
+    max-width: 400px;
+    margin: 0 auto 30px auto;
+    padding: 0;
+    list-style-type: disc;
+}
+
+ul[role="list"] li[role="listitem"] {
+    padding: 5px 0;
+    font-size: 1.05em;
+}
+
+/* Optional: Responsive */
+@media (max-width: 600px) {
+    nav[role="navigation"] ul {
+        flex-direction: column;
+    }
+    nav[role="navigation"] li {
+        margin: 5px 0;
+    }
+}
